@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Liar’s Dice practice</title><meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="game.css"></head><body>
+<div class="w page">
+<header><div><a href="../../">Menu</a><h1>Play as Vander</h1></div><button id="new">New game</button></header>
+<section class="felt" aria-label="The table"><div id="seats"></div><div id="mid" aria-live="polite"></div><div id="hand"></div></section>
+<section id="act"></section>
+<section id="coach"></section>
+<section id="sig"></section>
+<div class="two">
+<section class="box"><h2>This round</h2><ol id="trail"></ol><details><summary>Earlier rounds</summary><ol id="log"></ol></details></section>
+<section class="box"><h2>How you want to practice</h2>
+<label><input type="checkbox" id="o-tips"><span>Show the coach</span></label>
+<label><input type="checkbox" id="o-slow"><span>Go slowly. Wait for my tap after each player.</span></label>
+<label><input type="checkbox" id="o-both"><span>I play Lyla’s hand too, like at the real table</span></label>
+<label><input type="checkbox" id="o-real"><span>I’m rolling real dice and tapping them in</span></label>
+<label><input type="checkbox" id="o-cheat"><span>The party can use their tricks</span></label></section></div>
+<section class="box"><h2>How everyone cheats</h2>
+<p><b>You and Lyla</b> signal each other under the table, so you can always see both hands. That is your cheat, and it never runs out.</p>
+<p><b>Each party member</b> gets three tricks a game, in any mix. They need the right skill for each one, except Fated Luck, which anyone can use.</p>
+<dl id="tricks"></dl>
+<h3>Who has which trick</h3><p class="mut">Godfried and Herkulee are set from their sheets. Lucy and Husk start with only Fated Luck, because there is no sheet for them here. Tap to add what they have.</p><div id="who"></div></section>
+<section class="box"><h2>The rules</h2><ol class="rules"><li>Everyone hides five dice. 1s are wild and count as any number.</li><li>A bid is a guess about <b>every cup on the table together</b>, not just your own. “Six 4s” means at least six 4s under all the cups.</li><li>The next player to the left must bid higher or call liar. Higher means more dice, or the same count of a bigger number.</li><li>On liar, all the cups come up. If the bid was true, the caller loses a die. If not, the bidder does.</li><li>Everyone rolls again, and whoever lost the die bids first.</li><li>Last one with dice wins.</li></ol></section>
+</div>
+<dialog id="gate"><h2>DM’s side of the table</h2><p>This page shows what the DM’s characters are up to. If you’re a player, head back now.</p><div class="row"><button class="go" id="in">I’m the DM</button><a class="btn" href="../../">Back to the menu</a></div></dialog>
+<script src="game.js"></script></body></html>
